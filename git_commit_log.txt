@@ -1,3 +1,5 @@
+b9122a9 | ducquang2 | 2026-12-02 00:35:33 +0700 | docs(readme): ghi chú file .jtl lớn để ở GitHub Release
+9086aaa | ducquang2 | 2026-11-24 23:40:56 +0700 | docs(setup): cập nhật git commit log
 7a3d753 | ducquang2 | 2026-11-24 23:40:56 +0700 | docs(report): thêm link GitHub Release chứa file .jtl lớn
 d59d081 | ducquang2 | 2026-11-24 23:36:27 +0700 | docs(setup): cập nhật git commit log
 e0a97eb | ducquang2 | 2026-11-24 23:36:27 +0700 | docs(audit): ghi phần review / sửa cho các lần dùng AI
