@@ -11,8 +11,11 @@
 | Repo | https://github.com/ducquang2/HW05-Performance |
 | Video demo | https://youtu.be/KncU1IYrMR4 |
 | Video skill | chưa có |
+| File `.jtl` Stress, Spike, Soak | https://github.com/ducquang2/HW05-Performance/releases/tag/results-20261124 |
 
 Report chính: [`report/HW05_Report.md`](report/HW05_Report.md).
+
+> **Lưu ý:** file zip nộp bị giới hạn 20 MB nên chỉ chứa `.jtl` của Load và 4 thư mục HTML report. `.jtl` của Stress, Spike, Soak (nén 25 / 11 / 56 MB, giải nén ~0,5 / 0,2 / 1,1 GB) nằm ở GitHub Release trên. Tải về rồi giải nén vào `results/`.
 
 ## Bảng tự chấm
 
